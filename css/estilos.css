@@ -9,13 +9,16 @@ section {
 }
 
 body {
+    margin-top: 100px;
     display: flex;
     font-family: Arial, sans-serif;
-    background-color: #030303;
+    background-color: #0F172A;
 }
 
 .cuerpo {
-    width: 95%;
+    margin-top: 200px;
+    height: 30%;
+    width: 70%;
     margin: 30px auto;
     border: 3px solid #00000000;
 
@@ -37,9 +40,9 @@ header {
 }
 
 .contenido {
-    padding: 10px;
+    padding: 30px;
     background: linear-gradient(90deg, rgb(113, 27, 154), #811db4);
-    
+
 }
 
 nav {
@@ -52,22 +55,25 @@ nav {
 }
 
 main {
-    background-color: rgb(255, 255, 255);
-    padding: 200px;
+    background-color: rgb(179, 179, 179);
+    padding: 10px;
     display: flex;
-    justify-content: flex;
+    justify-content: right;
     width: 50%;
+    border-bottom-left-radius: 20px;
+    flex-direction: column;
+    align-items: center;
 }
 
 aside {
-    background-color: rgb(71, 4, 45);
+    background-color: rgb(84, 195, 255);
     color: white;
     padding: 20px;
-    justify-content: flex;
+    justify-content: center;
     width: 50%;
-    display:flex;
-    flex-direction:column;
-
+    display: flex;
+    flex-direction: column;
+    border-bottom-right-radius: 20px;
 }
 
 
@@ -91,11 +97,14 @@ h2 {
 }
 
 h3 {
+    text-align: center;
     font-family: 'Russo One', sans-serif;
     letter-spacing: 0px;
-    color: black;
-    margin-bottom: 35px;
+    color: rgb(0, 0, 0);
+    margin-top: 30px;
+    margin-bottom: 20px;
 }
+
 h5 {
     font-family: 'Russo One', sans-serif;
     letter-spacing: 0px;
@@ -105,21 +114,28 @@ h5 {
 h4 {
     font-family: 'Russo One', sans-serif;
     letter-spacing: 1px;
-    color: #000000;
+    color: #69f15f;
 }
 
-img {
-    margin-top: 20px;
+p{
+    padding: 40px;
+    font-family: 'Russo One', sans-serif;
+    letter-spacing: 0px;
+    color: #1E293B;
+    text-align: justify;
+}
+
+.col50 {
+    margin-top: 50px;
+    margin-bottom: 20px;
     padding: 40px;
     width: 400px;
     height: auto;
 }
-.imagenTeam {
-  text-align: left; /* Centrar la imagen */
-}
 
-.imagenTeam img {
-  width: 100%; 
-  max-width: 400px; 
-  border-radius: 80px; /
+.imagenTeam {
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 80px;
 }
